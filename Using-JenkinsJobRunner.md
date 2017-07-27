@@ -1,7 +1,7 @@
 This class has been added to simplify the automation of running a Jenkins Job.
 
 ```c#
-private JenkinsBuild RunJenkinsJob(JenkinsClient client, string jobName, IDictionary<string, string> jobParameters)
+private JenkinsBuild RunJenkinsJob(JenkinsClient client, string jobName, IDictionary<string, string> jobParameters = null)
 {
     var runner = new JenkinsJobRunner(client);
 
