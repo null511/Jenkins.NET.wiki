@@ -1,6 +1,6 @@
 
 ```C#
-jenkinsClient = new JenkinsClient {
+var jenkinsClient = new JenkinsClient {
     // Local
     BaseUrl = "http://localhost:8080",
     
