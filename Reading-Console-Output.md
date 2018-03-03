@@ -8,4 +8,4 @@ There are multiple options for retrieving Console Output from a Jenkins Build.
 
 -----
 
-Two utility classes have also been created to simplify the process of reading progressive output, `JenkinsProgressiveTextReader` and `JenkinsProgressiveHtmlReader`.
+Two utility classes have also been created to simplify the process of reading progressive output, [JenkinsProgressiveTextReader](Using-JenkinsProgressiveTextReader) and `JenkinsProgressiveHtmlReader`.
