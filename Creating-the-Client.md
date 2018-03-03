@@ -14,6 +14,7 @@ var jenkinsClient = new JenkinsClient {
 ```
 
 **note**: _When using credentials you must provide the Api-Token of the user, not the actual password._
+
 -----
 
 ## Jobs
