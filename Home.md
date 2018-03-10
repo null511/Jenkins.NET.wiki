@@ -1,4 +1,4 @@
-Welcome to the Jenkins.NET wiki!
+Welcome to the Jenkins.NET wiki! View recently made [changes](Changes).
 
 Examples:
 - [Creating the Client](Creating-the-Client)
