@@ -10,5 +10,5 @@
 \- [[Reading Console Output]]
 
 **Utilities**  
-\- [Using JenkinsJobRunner](Using-JenkinsJobRunner)  
-\- [Using JenkinsProgressiveTextReader](Using-JenkinsProgressiveTextReader)
+\- [JenkinsJobRunner](Using-JenkinsJobRunner)  
+\- [JenkinsProgressiveTextReader](Using-JenkinsProgressiveTextReader)
