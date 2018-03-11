@@ -1,5 +1,5 @@
-[[Home]]
+[[Home]]  
 [[Changes]]
 
 **Getting Started**  
-[[x]]
+[Creating the Client](Creating-The-Client)
