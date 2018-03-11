@@ -1,0 +1,10 @@
+Before performing any interactions with Jenkins, a `JenkinsClient` instance must be defined. This will be the base of all Jenkins operations. If your Jenkins node requires authentication, the credentials may be provided as well.
+
+```C#
+// Local Jenkins instance using Guest credentials
+var client = new JenkinsClient {
+    BaseUrl = "http://localhost:8080/",
+    UserName = "Guest",
+    ApiToken = "0123456789ABCDEF",
+};
+```
